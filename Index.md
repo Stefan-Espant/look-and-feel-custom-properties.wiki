@@ -11,7 +11,7 @@ Voor de leertaak "Look and Feel" heb ik een aantal `custom properties` aan kleur
 
 ## Een betere structuur hebt toegepast in jouw CSS bestand(en) en dit hebt gedocumenteerd in de wiki van de leertaak
 
-Om aan te tonen dat ik custom properties heb toegepast, staat hieronder een voorbeeld code in css die aantoont hoe de kleur en border-radius over een custom property beschikken.
+Om aan te tonen dat ik custom properties heb toegepast, staat hieronder een voorbeeld code in css die aantoont hoe de kleur en border-radius over een `custom property` beschikken.
 
 <img width="360" alt="Schermafbeelding 2022-12-13 om 09 45 27" src="https://user-images.githubusercontent.com/89298385/207268761-dc66adf2-0054-4397-9851-a178bf2f5707.png">
 
