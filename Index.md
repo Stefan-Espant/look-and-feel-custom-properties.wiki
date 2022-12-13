@@ -7,6 +7,31 @@ Voor de leertaak "Look and Feel" heb ik een aantal `custom properties` aan kleur
 
 [Zie de :root section in de style.css](https://github.com/Stefan-Espant/look-and-feel-corporate-identity/blob/492d3b7d19b8d69c38c42bd8a698e9ac5959adfe/styles/style.css#L1-L22)
 
+```css
+:root {
+
+  /* color */
+  --c-primary: #B9005F;
+  --c-default: #fff;
+  --c-light: #fff;
+  --c-accent-primary: #eee;
+  --c-accent-secundary: #888;
+  --c-accent-tetriary: #444;
+  --c-invert: #222;
+  --c-alert: #E30059;
+  --c-warning: #FFD05F;
+  --c-succes: #25AE93;
+  --c-info: #606eb3;
+
+  /* border */
+
+  --border-radius-min: 0.2em;
+  --border-radius-default: 0.4em;
+  --border-radius-round: 50%;
+
+}
+```
+
 
 
 ## Een betere structuur hebt toegepast in jouw CSS bestand(en) en dit hebt gedocumenteerd in de wiki van de leertaak
